@@ -61,4 +61,4 @@ Run "Generate"
 
 `Click "Open Project"`
 
-Now you can start development.
+Now you can start development. https://docs.mitk.org/nightly/FirstSteps.html
