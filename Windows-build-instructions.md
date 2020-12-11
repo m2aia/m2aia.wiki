@@ -49,8 +49,16 @@ Now set the additional changes to the CMake configuration.
 
 `Click "Open Project"`
 
-`Build the BUILD_ALL target`
+`Build the BUILD_ALL target` (may take some time)
 
+`Open CMake`
 
+* Set "Where to build the binaries" to C:/M2aiaWorkdir/M2aia-superbuild/MITK-build
 
+* and enable MITK_BUILD_APP_M2aia
 
+Run "Generate"
+
+`Click "Open Project"`
+
+Now you can start the development.
