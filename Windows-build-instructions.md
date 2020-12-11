@@ -61,4 +61,4 @@ Run "Generate"
 
 `Click "Open Project"`
 
-Now you can start the development.
+Now you can start development.
