@@ -2,7 +2,7 @@ Requirements:
 
 * Visual Studio 2019 (Community Edition, during installation enable the Workload "Desktop development with C++")
 * Qt 5.12.9
-* CMake
+* CMake 3.16.2
 * Git
 
 `Create a new folder` (due to path length restrictions on windows it should be placed very low in the folder hierarchy)
