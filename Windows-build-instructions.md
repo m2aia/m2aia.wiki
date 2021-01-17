@@ -1,8 +1,8 @@
 Requirements: 
 
-* Visual Studio 2019 (Community Edition, during installation enable the Workload "Desktop development with C++")
+* Visual Studio 2017 (Community Edition, during installation enable the Workload "Desktop development with C++")
 * Qt 5.12.9
-* CMake 3.16.2
+* CMake 3.19.2
 * Git
 
 `Create a new folder` (due to path length restrictions on windows it should be placed very low in the folder hierarchy)
@@ -21,7 +21,7 @@ git clone https://github.com/mitk/mitk
 git clone https://github.com/jtfcordes/m2aia
 
 cd mitk
-git checkout snapshots/2020-11-19
+git checkout snapshots/2020-12-21
 git apply ../m2aia/Patch/patchMitk.diff
 ```
 
