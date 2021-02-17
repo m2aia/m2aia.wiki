@@ -41,9 +41,7 @@ An error may occur. You may be ask for the Qt directory. Set it e.g. to C:/Qt/5.
 
 Now set the additional changes to the CMake configuration.
 
-* MITK_USE_Boost_LIBRARIES add 'filesystem'
 * MITK_EXTENSION_DIRS add 'C:/M2aiaWorkdir/m2aia'
-* enable MITK_USE_MatchPoint (may require to enable the "Advanced checkbox" in CMake)
 
 `Run "Generate"`
 
